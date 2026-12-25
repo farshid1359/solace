@@ -1,0 +1,55 @@
+{
+  "name": "solace",
+  "productName": "SOLACE",
+  "version": "1.0.0",
+  "description": "SOLACE - SOLution-set Analysis & Certified Enumeration for nonlinear PDEs with multiple solutions",
+  "main": "main.js",
+  "author": "Farshid Khojasteh",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "dependencies": {
+    "plotly.js-dist-min": "^2.35.2"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "org.solace.desktop",
+    "productName": "SOLACE",
+    "copyright": "Copyright © 2026 Farshid Khojasteh",
+    "directories": { "output": "dist" },
+    "files": [
+      "main.js",
+      "preload.js",
+      "package.json",
+      "renderer/**/*",
+      "node_modules/plotly.js-dist-min/**/*"
+    ],
+    "extraResources": [
+      { "from": "build/engine/solace-engine", "to": "engine" },
+      { "from": "bundle/papers", "to": "papers" }
+    ],
+    "asar": true,
+    "compression": "maximum",
+    "win": {
+      "target": "nsis",
+      "icon": "renderer/assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "SOLACE",
+      "installerIcon": "renderer/assets/icon.ico",
+      "uninstallerIcon": "renderer/assets/icon.ico",
+      "artifactName": "SOLACE-Setup-${version}.exe"
+    }
+  }
+}

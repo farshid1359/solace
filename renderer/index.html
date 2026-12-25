@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:">
+  <title>SOLACE</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- ======================= title bar ======================= -->
+  <header class="titlebar">
+    <img src="assets/icon.png" alt="">
+    <div class="brand">
+      <div class="name">SOLACE</div>
+      <div class="tagline">SOLution-set Analysis &amp; Certified Enumeration</div>
+    </div>
+  </header>
+
+  <div class="shell">
+    <!-- ======================= navigation ======================= -->
+    <nav class="nav" id="nav">
+      <button class="nav-item active" data-page="home">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</button>
+      <button class="nav-item" data-page="discover">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Certify &amp; Discover</button>
+      <button class="nav-item" data-page="operator">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8 7l8 4M8 17l8-4"/></svg>Solution-Set Operator</button>
+      <div class="nav-sep"></div>
+      <button class="nav-item" data-page="help">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7v.5"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>Help &amp; About</button>
+      <div class="nav-spacer"></div>
+      <button class="nav-item" data-page="settings">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg>Settings</button>
+      <div class="status-pill" title="Computation engine status"><span class="dot" id="engine-dot"></span><span id="engine-text">Starting engine…</span></div>
+    </nav>
+
+    <!-- ======================= content ======================= -->
+    <main class="content">
+
+      <!-- HOME -->
+      <section class="page active" id="page-home">
+        <div class="hero">
+          <svg class="waves" viewBox="0 0 400 200" fill="none" stroke="#fff" stroke-width="2"><path d="M0 150 C80 40 160 40 200 100 S320 180 400 60"/><path d="M0 120 C70 170 150 20 220 90 S330 140 400 30" opacity=".7"/><path d="M0 90 C90 20 170 160 240 110 S340 40 400 120" opacity=".5"/></svg>
+          <h1>SOLACE</h1>
+          <div class="acronym"><b>SOL</b>ution-set <b>A</b>nalysis &amp; <b>C</b>ertified <b>E</b>numeration</div>
+          <p>Find, prove and learn <em>all</em> solutions of nonlinear partial differential equations that have more than one solution. Every solution SOLACE reports carries a mathematical certificate: it provably exists, it is the only solution in an explicit neighbourhood, and its stability (Morse index) is known.</p>
+        </div>
+
+        <div class="module-cards">
+          <div class="card module-card">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div>
+            <h3>Certify &amp; Discover</h3>
+            <p class="hint">Search for the multiple solutions of a nonlinear boundary-value problem and prove each one with an a posteriori Krawczyk certificate.</p>
+            <ul><li>Bratu, reaction–diffusion, boundary-layer, Allen–Cahn and quadratic 2D problems</li><li>Certified error bound, uniqueness radius and Morse index for every solution</li><li>Rigorous deduplication: a certified lower bound on the number of solutions</li></ul>
+            <div class="actions"><button class="btn primary" data-goto="discover">Open module</button></div>
+          </div>
+          <div class="card module-card">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="12" r="2.2"/><path d="M8 7l8 4M8 17l8-4"/></svg></div>
+            <h3>Solution-Set Operator</h3>
+            <p class="hint">A trained neural operator proposes the <em>whole set</em> of solutions in one forward pass; SOLACE refines and certifies each proposal.</p>
+            <ul><li>1D reaction–diffusion family: change the forcing, see all solutions instantly</li><li>2D problem: explore how the solution set changes with the load s</li><li>Side-by-side comparison with random-start Newton</li></ul>
+            <div class="actions"><button class="btn primary" data-goto="operator">Open module</button></div>
+          </div>
+        </div>
+
+        <div class="section-label">Getting started</div>
+        <div class="steps">
+          <div class="card"><div class="step-num">1</div><h3>Choose a problem</h3><p class="hint">Pick an equation and set its parameters with the sliders. The equation and a short description are shown for each problem.</p></div>
+          <div class="card"><div class="step-num">2</div><h3>Run</h3><p class="hint">Press <b>Run</b>. Progress is shown live; you can stop a computation at any time.</p></div>
+          <div class="card"><div class="step-num">3</div><h3>Inspect &amp; export</h3><p class="hint">Click a solution to view it. Every row is certified. Export the results to CSV or JSON.</p></div>
+        </div>
+      </section>
+
+      <!-- CERTIFY & DISCOVER -->
+      <section class="page" id="page-discover">
+        <h1 class="page-title">Certify &amp; Discover</h1>
+        <p class="page-desc">Random initial guesses are refined by (deflated) Newton's method; every converged iterate is passed to a rigorous Krawczyk certificate. Only certified, pairwise distinct solutions are reported.</p>
+        <div class="commandbar">
+          <button class="btn primary" id="d-run"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></svg>Run</button>
+          <button class="btn subtle" id="d-stop" disabled><svg viewBox="0 0 16 16" fill="currentColor"><rect x="3.5" y="3.5" width="9" height="9" rx="1"/></svg>Stop</button>
+          <div class="grow"></div>
+          <button class="btn subtle" id="d-export-csv" disabled><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 2v8m0 0L5 7m3 3 3-3M3 12.5h10"/></svg>Export CSV</button>
+          <button class="btn subtle" id="d-export-json" disabled><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><path d="M8 2v8m0 0L5 7m3 3 3-3M3 12.5h10"/></svg>Export JSON</button>
+        </div>
+        <div class="grid-2">
+          <div class="stack">
+            <div class="card">
+              <h3>Problem</h3>
+              <div class="problem-list" id="d-problems"></div>
+              <div class="equation math" id="d-equation"></div>
+              <p class="hint" id="d-about"></p>
+            </div>
+            <div class="card">
+              <h3>Parameters</h3>
+              <div id="d-params"></div>
+              <div class="section-label">Search</div>
+              <div class="field">
+                <div class="field-head"><label>Random initial guesses</label><span class="val" id="d-starts-val">40</span></div>
+                <div class="slider-row"><input type="range" id="d-starts" min="5" max="200" step="5" value="40"></div>
+              </div>
+              <label class="toggle"><input type="checkbox" id="d-deflation" checked><span class="track"></span><span>Deflation (avoid re-finding known solutions)</span></label>
+            </div>
+          </div>
+          <div class="stack">
+            <div class="card">
+              <div class="progress" id="d-progress"><div></div></div>
+              <div class="progress-text" id="d-progress-text">Ready. Choose a problem and press Run.</div>
+            </div>
+            <div class="tiles">
+              <div class="tile"><div class="k">Certified solutions</div><div class="v" id="t-sols">–</div><div class="s">pairwise distinct</div></div>
+              <div class="tile"><div class="k">Newton runs converged</div><div class="v" id="t-conv">–</div><div class="s" id="t-conv-s">of the initial guesses</div></div>
+              <div class="tile"><div class="k">Smallest separation</div><div class="v" id="t-sep">–</div><div class="s">max-norm between solutions</div></div>
+              <div class="tile"><div class="k">Elapsed</div><div class="v" id="t-time">–</div><div class="s">search + certification</div></div>
+            </div>
+            <div class="card">
+              <div class="row" style="justify-content:space-between"><h3>Solutions</h3><span class="hint" id="d-plot-hint" style="margin:0"></span></div>
+              <div id="d-plot" class="plot"><div class="empty"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 17c3-8 6-8 9 0s6 8 9 0"/></svg><div>No results yet</div></div></div></div>
+              <div class="gallery" id="d-gallery" style="margin-top:12px"></div>
+            </div>
+            <div class="card">
+              <h3>Certificates</h3>
+              <p class="hint">ρ: certified bound on the distance to the exact discrete solution. R: radius within which this solution is proved unique. Morse index: number of unstable directions (0 = stable).</p>
+              <div class="table-wrap"><table><thead><tr><th>#</th><th>Status</th><th>Morse</th><th>max u</th><th>min u</th><th>Error bound ρ</th><th>Uniqueness radius R</th><th>Residual</th></tr></thead><tbody id="d-table"></tbody></table></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOLUTION-SET OPERATOR -->
+      <section class="page" id="page-operator">
+        <h1 class="page-title">Solution-Set Operator</h1>
+        <p class="page-desc">A trained network maps the problem data to a set of candidate solutions in one forward pass. Each kept candidate is refined by a few Newton steps and certified; duplicates are merged rigorously.</p>
+        <div class="pivot" id="op-pivot"><button class="active" data-tab="op-1d">1D reaction–diffusion</button><button data-tab="op-2d">2D problem</button></div>
+
+        <div class="tabpane active" id="op-1d">
+          <div class="commandbar">
+            <button class="btn primary" id="o1-run"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></svg>Predict solution set</button>
+            <button class="btn subtle" id="o1-random"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.3"><rect x="2.5" y="2.5" width="11" height="11" rx="2"/><circle cx="5.5" cy="5.5" r=".9" fill="currentColor"/><circle cx="10.5" cy="10.5" r=".9" fill="currentColor"/><circle cx="8" cy="8" r=".9" fill="currentColor"/></svg>Random instance</button>
+            <button class="btn subtle" id="o1-stop" disabled>Stop</button>
+          </div>
+          <div class="grid-2">
+            <div class="stack">
+              <div class="card">
+                <h3>Problem data</h3>
+                <div class="equation math">D u″ + κ tanh u = f(x) on (−1, 1)<br>f from u*(x) = A sin³(w x + φ),  D = 0.01, κ = 0.7</div>
+                <div id="o1-params"></div>
+                <div class="section-label">Comparison</div>
+                <label class="toggle"><input type="checkbox" id="o1-compare" checked><span class="track"></span><span>Also run random-start Newton</span></label>
+                <div class="field" style="margin-top:12px">
+                  <div class="field-head"><label>Random starts M</label><span class="val" id="o1-M-val">32</span></div>
+                  <div class="slider-row"><input type="range" id="o1-M" min="4" max="128" step="4" value="32"></div>
+                </div>
+              </div>
+              <div class="card"><h3>Forcing f(x)</h3><div id="o1-forcing" class="plot sm"></div></div>
+            </div>
+            <div class="stack">
+              <div class="card"><div class="progress" id="o1-progress"><div></div></div><div class="progress-text" id="o1-progress-text">Adjust the forcing and press Predict solution set.</div></div>
+              <div class="tiles">
+                <div class="tile"><div class="k">Certified solutions</div><div class="v" id="o1-t-sols">–</div><div class="s">operator + certificate</div></div>
+                <div class="tile"><div class="k">Newton iterations</div><div class="v" id="o1-t-its">–</div><div class="s">for the whole set</div></div>
+                <div class="tile"><div class="k">Random-start Newton</div><div class="v" id="o1-t-base">–</div><div class="s" id="o1-t-base-s">certified solutions</div></div>
+                <div class="tile"><div class="k">Time</div><div class="v" id="o1-t-time">–</div><div class="s" id="o1-t-time-s">incl. certification</div></div>
+              </div>
+              <div class="card">
+                <div class="row" style="justify-content:space-between"><h3>Proposals and certified solutions</h3></div>
+                <div class="row" style="gap:16px; align-items:stretch">
+                  <div style="flex:1; min-width:0"><div class="hint">Network proposals (no Newton step)</div><div id="o1-slots" class="plot sm"><div class="empty"><div>No prediction yet</div></div></div></div>
+                  <div style="flex:1; min-width:0"><div class="hint">Certified solutions (colour = Morse index)</div><div id="o1-sols" class="plot sm"><div class="empty"><div>No prediction yet</div></div></div></div>
+                </div>
+              </div>
+              <div class="card">
+                <h3>Certificates</h3>
+                <div class="table-wrap"><table><thead><tr><th>#</th><th>Status</th><th>Certified Morse</th><th>Predicted Morse</th><th>max u</th><th>Error bound ρ</th><th>Uniqueness radius R</th></tr></thead><tbody id="o1-table"></tbody></table></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tabpane" id="op-2d">
+          <div class="commandbar">
+            <button class="btn primary" id="o2-run"><svg viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></svg>Predict solution set</button>
+            <button class="btn subtle" id="o2-stop" disabled>Stop</button>
+          </div>
+          <div class="grid-2">
+            <div class="stack">
+              <div class="card">
+                <h3>Problem data</h3>
+                <div class="equation math">−Δu = u² − s sin(πx) sin(πy) on (0,1)², u = 0 on ∂Ω<br>24 × 24 interior grid</div>
+                <div class="field">
+                  <div class="field-head"><label>Load s</label><span class="val" id="o2-s-val">800</span></div>
+                  <div class="slider-row"><input type="range" id="o2-s" min="0" max="1000" step="5" value="800"><input type="number" id="o2-s-num" min="0" max="1000" step="5" value="800"></div>
+                </div>
+                <div class="section-label">Comparison</div>
+                <label class="toggle"><input type="checkbox" id="o2-compare"><span class="track"></span><span>Also run random-start Newton</span></label>
+                <div class="field" style="margin-top:12px">
+                  <div class="field-head"><label>Random starts M</label><span class="val" id="o2-M-val">32</span></div>
+                  <div class="slider-row"><input type="range" id="o2-M" min="4" max="96" step="4" value="32"></div>
+                </div>
+              </div>
+              <div class="card"><h3>Bifurcation diagram</h3><p class="hint">Certified solutions over s (precomputed sweep). Click anywhere to choose s.</p><div id="o2-diagram" class="plot sm"></div></div>
+            </div>
+            <div class="stack">
+              <div class="card"><div class="progress" id="o2-progress"><div></div></div><div class="progress-text" id="o2-progress-text">Choose s and press Predict solution set.</div></div>
+              <div class="tiles">
+                <div class="tile"><div class="k">Certified solutions</div><div class="v" id="o2-t-sols">–</div><div class="s">operator + certificate</div></div>
+                <div class="tile"><div class="k">Newton iterations</div><div class="v" id="o2-t-its">–</div><div class="s">for the whole set</div></div>
+                <div class="tile"><div class="k">Random-start Newton</div><div class="v" id="o2-t-base">–</div><div class="s" id="o2-t-base-s">certified solutions</div></div>
+                <div class="tile"><div class="k">Time</div><div class="v" id="o2-t-time">–</div><div class="s">incl. certification</div></div>
+              </div>
+              <div class="card">
+                <h3>Certified solutions</h3>
+                <p class="hint">Click a thumbnail to enlarge it. Colour scale symmetric about 0 (blue negative, orange positive).</p>
+                <div class="row" style="align-items:flex-start; gap:16px">
+                  <div id="o2-main" class="plot" style="flex:1.1; min-width:0"><div class="empty"><div>Choose s and press <b>Predict solution set</b> to see the certified solutions.</div></div></div>
+                  <div class="gallery" id="o2-gallery" style="flex:1; min-width:0"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HELP -->
+      <section class="page help" id="page-help">
+        <h1 class="page-title">Help &amp; About</h1>
+        <p class="page-desc">SOLACE (<b>SOL</b>ution-set <b>A</b>nalysis &amp; <b>C</b>ertified <b>E</b>numeration) implements the methods of two research papers on nonlinear PDEs with multiple solutions.</p>
+        <div class="card">
+          <h2 style="margin-top:0">What does “certified” mean?</h2>
+          <p>A reported solution is not just a converged iterate. For each candidate ũ, SOLACE evaluates a Krawczyk-type contraction test with rigorous rounding-error control (the residual is enclosed in interval arithmetic). If the test passes, it is <em>proved</em> that the discretized equation has exactly one solution within distance R of ũ, that this solution is within ρ of ũ, and that it is nondegenerate. For symmetric problems the Morse index is certified as well.</p>
+          <dl>
+            <dt>Error bound ρ</dt><dd>Certified upper bound on the max-norm distance between the reported vector and the exact solution of the discrete problem.</dd>
+            <dt>Uniqueness radius R</dt><dd>No other solution exists within this max-norm distance. Two certified solutions whose centres are farther apart than their error bounds are guaranteed to be different.</dd>
+            <dt>Morse index</dt><dd>Number of negative eigenvalues of the Jacobian, i.e. unstable directions of the associated gradient flow. Index 0 means a stable steady state.</dd>
+            <dt>Solution-set operator</dt><dd>A neural network trained to output all solutions at once (a fixed number of “slots”, each with an existence probability). Its proposals are always verified by the certificate before they are reported.</dd>
+          </dl>
+          <h2>Tips</h2>
+          <ul>
+            <li>More random initial guesses find more solutions but take longer. Deflation helps to avoid re-finding the same solution.</li>
+            <li>The number of certified solutions is a <em>lower bound</em>: solutions that no initial guess approaches are not found.</li>
+            <li>Close to a fold (e.g. λ near 3.5138 for Bratu) solutions become ill-conditioned and harder to certify.</li>
+            <li>A running computation can be stopped with <span class="kbd">Stop</span>; the engine restarts automatically.</li>
+          </ul>
+          <h2>Requirements</h2>
+          <p>The installed version of SOLACE is self-contained: it includes its own computation engine (NumPy, SciPy, mpmath, PyTorch), the certificate code and the trained models. No other software is needed. When SOLACE is run from its source folder instead, it uses a local Python 3 installation; set the environment variable <span class="kbd">SOLACE_PYTHON</span> if Python is not on the PATH.</p>
+          <div id="about-env" class="hint"></div>
+          <h2>Methods</h2>
+          <ul>
+            <li><b>Certified Multiplicity</b>: a posteriori verification of the multiple solutions of nonlinear elliptic problems discovered by neural networks.</li>
+            <li><b>Learning the Solution Set</b>: a multi-solution equilibrium operator for nonlinear PDEs with certified outputs.</li>
+          </ul>
+          <p>© F. Khojasteh. SOLACE version 1.0.</p>
+        </div>
+      </section>
+
+      <!-- SETTINGS -->
+      <section class="page" id="page-settings">
+        <h1 class="page-title">Settings</h1>
+        <p class="page-desc">Personalise SOLACE.</p>
+        <div class="card" style="max-width:640px">
+          <h3>App theme</h3>
+          <p class="hint">Choose how SOLACE looks.</p>
+          <div class="row" id="theme-choice">
+            <label class="toggle"><input type="radio" name="theme" value="system" checked> System</label>
+            <label class="toggle"><input type="radio" name="theme" value="light"> Light</label>
+            <label class="toggle"><input type="radio" name="theme" value="dark"> Dark</label>
+          </div>
+          <div class="section-label">Computation engine</div>
+          <div class="row"><button class="btn" id="restart-engine">Restart engine</button><span class="hint" id="engine-detail" style="margin:0"></span></div>
+        </div>
+      </section>
+    </main>
+  </div>
+  <div class="toast-host" id="toasts"></div>
+
+  <script src="../node_modules/plotly.js-dist-min/plotly.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
